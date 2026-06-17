@@ -1,0 +1,51 @@
+{
+  "scenario": "A",
+  "feature_columns": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences",
+    "G1",
+    "G2"
+  ],
+  "target": "riesgo_academico",
+  "model_files": {
+    "logistic_regression": "models/logistic_regression.pkl",
+    "decision_tree": "models/decision_tree.pkl",
+    "random_forest": "models/random_forest.pkl"
+  },
+  "summary": {
+    "rows": 395,
+    "columns": 33,
+    "null_values": 0,
+    "duplicates": 0,
+    "target_rate": 0.3291139240506329,
+    "scenario": "A"
+  }
+}

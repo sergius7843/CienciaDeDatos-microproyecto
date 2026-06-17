@@ -1,0 +1,5 @@
+{
+  "best_model": "Random Forest",
+  "selection_criterion": "Highest F1-score for class 1, using recall as tie-breaker.",
+  "scenario": "A"
+}
